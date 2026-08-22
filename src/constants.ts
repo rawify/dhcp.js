@@ -1,4 +1,3 @@
-
 export const DHCPDISCOVER = 1 as const;
 export const DHCPOFFER = 2 as const;
 export const DHCPREQUEST = 3 as const;
