@@ -1,4 +1,5 @@
-_
+coverage/
+dist/
+node_modules/
+*.tgz
 .DS_Store
-node_modules
-

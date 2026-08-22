@@ -1,0 +1,13 @@
+require('./authentication.test.cjs');
+require('./address-probe.test.cjs');
+require('./client.test.cjs');
+require('./cli-output.test.cjs');
+require('./codec.test.cjs');
+require('./extensions.test.cjs');
+require('./lease-manager.test.cjs');
+require('./logger.test.cjs');
+require('./public-api.test.cjs');
+require('./relay-agent.test.cjs');
+require('./sequential-buffer.test.cjs');
+require('./server.test.cjs');
+require('./server-subnets.test.cjs');
