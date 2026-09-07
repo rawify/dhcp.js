@@ -1,0 +1,6 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "dhcp.js",
+  "description": "DHCPv4 server and client for Node.js with TypeScript declarations and ESM/CommonJS entry points.",
+  "excludeFolders": ["dist", "node_modules", "coverage", "_"]
+}

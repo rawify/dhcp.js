@@ -4,6 +4,8 @@
 
 A dependency-free, type-safe DHCPv4 client, server, and traffic watcher for Node.js. The package ships native ESM, CommonJS, and TypeScript declarations.
 
+Use `dhcp` to implement or observe DHCPv4 directly in a Node.js process, including relays, PXE options, multiple subnets, static allocation, and RFC 3118 authentication. It is not a wrapper around the operating system's DHCP service and deliberately does not configure host interfaces after a lease is obtained. For ordinary application networking, leave address configuration to the operating system rather than embedding a DHCP client.
+
 ## Requirements
 
 - Node.js 20 or newer

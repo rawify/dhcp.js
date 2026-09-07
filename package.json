@@ -1,7 +1,7 @@
 {
   "name": "dhcp",
-  "version": "1.0.0",
-  "description": "The RAW DHCP server and client written in TypeScript",
+  "version": "1.0.1",
+  "description": "Type-safe DHCPv4 client, server, relay-aware watcher, and packet tools for Node.js",
   "type": "module",
   "main": "./dist/cjs/index.js",
   "module": "./dist/esm/index.js",
@@ -62,6 +62,8 @@
     "client",
     "bootp",
     "udp",
+    "pxe",
+    "network-configuration",
     "typescript"
   ],
   "funding": {
@@ -81,7 +83,7 @@
   "bugs": {
     "url": "https://github.com/rawify/dhcp.js/issues"
   },
-  "homepage": "https://github.com/rawify/dhcp.js#readme",
+  "homepage": "https://raw.org/software/libraries/dhcp-js/",
   "engines": {
     "node": ">=20"
   },
